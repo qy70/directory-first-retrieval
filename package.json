@@ -1,0 +1,35 @@
+{
+  "name": "directory-first-retrieval",
+  "version": "1.0.0",
+  "description": "Zero-dependency reference implementation of Directory-First Two-Pass Retrieval: lightweight catalog routing in Pass 1 and deterministic, budget-enforced content fetching in Pass 2.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./catalog": "./src/catalog.mjs",
+    "./select": "./src/select.mjs",
+    "./fetch": "./src/fetch.mjs",
+    "./pipeline": "./src/pipeline.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs"
+  },
+  "keywords": [
+    "rag",
+    "context-engineering",
+    "two-pass-retrieval",
+    "llm-agents",
+    "token-budget",
+    "zero-dependency"
+  ],
+  "author": "Qianyu (Jiahua Wang) <https://ssrqy.cn/work/>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qy70/directory-first-retrieval.git"
+  }
+}
