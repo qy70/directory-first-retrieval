@@ -167,4 +167,4 @@ console.log(result.trace);
 
 ## License
 
-MIT © [Qianyu (Jiahua Wang)](https://ssrqy.cn/work/)
+MIT © [Qianyu (Jiahua Wang)](https://ssrqy.cn/en/projects/ta/)
